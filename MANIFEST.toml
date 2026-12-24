@@ -1,4 +1,5 @@
 uuid = "d63dfdbf-b2cc-446c-9f42-fb0e69213e6b"
+interfaces = ["qt-gui"]
 name = "Label Variables"
 authors = ["Bob Swift"]
 description = "This plugin provides variables containing label information for a release for use in user or file naming scripts."
